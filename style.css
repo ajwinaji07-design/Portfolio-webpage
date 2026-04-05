@@ -1,0 +1,144 @@
+*
+{
+    margin: 0;
+}
+
+body{
+    background-color: #1f242d;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header{
+    margin: 10px;
+    padding: 10px;
+    color: chartreuse;
+    font-size: larger;
+}
+
+header nav a{
+    color: chartreuse;
+    margin-left: 300px;
+    padding: 10px;
+    text-align: center;
+    text-decoration: none;
+}
+
+header nav a:hover{
+    color: red;
+    cursor: pointer;
+    text-decoration: underline;
+}
+
+#About img{
+    margin-left: 800px;
+    padding-right: 50px;
+    border: 2px solid chartreuse;
+    border-radius: 1000px;   
+}
+
+#About,#Projects,#Contact{
+    margin-left: 20px;
+    color: white;
+}
+
+h2,h3,h4{
+    color:chartreuse;
+    font-size: x-large;
+}
+
+#projects.Card,h6{
+    color: white;
+    font-size: larger;
+    text-decoration: underline;
+}
+
+#Projects.Card,a{
+    color: rgb(0, 255, 0);
+    margin-left: 20px;
+}
+
+#Projects.Card,a:hover{
+    color: red;
+    cursor: pointer;
+}
+
+
+.sci{
+    display: inline-flex;
+    padding: 8px;    
+    border-radius: 30%;
+    font-size: 20px;
+    margin: 0 8px;   
+    transition: .5s;
+    text-decoration: none;
+    background-color: white;
+    color: #1f242d;
+}
+
+.btn{
+    display: inline-flex;
+    padding: 8px;
+    border: 2px solid #7cf03d;
+    border-radius: 30%;
+    font-size: 20px;
+    color: #1f242d;
+    margin: 0 8px;   
+    transition: .5s;
+    text-decoration: none;
+    background-color: #7cf03d;
+}
+
+
+
+footer{
+     background-color: rgb(22, 20, 33);
+     text-align: center;
+     color: rgb(244, 247, 251)
+    
+}
+
+ form{
+    color: rgb(243, 248, 248);
+}
+
+label{
+    display: block; 
+}
+
+form{
+    padding: 10px;
+    border:2px solid #7cf03d ;
+    width: 30%;
+    height: 30%;
+    margin-left: 20px;
+    border-radius: 
+}
+input [type="text"],input[type="number"]
+{
+    
+}
+
+div h6{
+    margin-left: 20px;
+    font-size: medium;
+    
+}
+input[type="button"]
+{
+    background-color: forestgreen;
+    color: blanchedalmond;
+    border-radius: 15%;
+}
+
+.class.sci{
+    color: black;
+}
+
+marquee h1{
+    color: rgb(0, 255, 247);
+
+}
+
+marquee h4{
+    color: #bdba0e;
+}
